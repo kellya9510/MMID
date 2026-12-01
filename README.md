@@ -60,3 +60,35 @@ Detailed descriptions of KoMMERCE and the MMID benchmark construction process ar
 ## Experimental Results
 
 For the overall experimental results on both the English and Korean versions, see [Experimental Results](./Experimental_Results.md).
+
+
+
+
+## Citation
+
+Please cite as:
+```
+
+
+## Citation
+
+Please cite as:
+```
+@inproceedings{10.1145/3770855.3817554,
+author = {Kim, Seulgi and Sun, Juoh and Kim, Sumin and Yoon, Taewoong and Kim, Yushin and Shin, Saim and Kim, Harksoo},
+title = {MMID: Multi-turn Multimodal Interactive Dialogue Benchmark},
+year = {2026},
+isbn = {9798400722592},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3770855.3817554},
+doi = {10.1145/3770855.3817554},
+booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+pages = {9230–9241},
+numpages = {12},
+keywords = {mllm benchmark, intractive dialogue, real-world scenario},
+location = {Jeju Island, Republic of Korea},
+series = {KDD '26}
+}
+```
+
