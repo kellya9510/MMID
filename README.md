@@ -64,11 +64,6 @@ For the overall experimental results on both the English and Korean versions, se
 
 
 
-## Citation
-
-Please cite as:
-```
-
 
 ## Citation
 
